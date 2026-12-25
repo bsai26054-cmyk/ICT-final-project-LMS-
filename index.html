@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ITU LMS</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+    <div class="brand" title="Information Technology University, Lahore">
+        <img
+                src="images.png"
+                alt="ITU Lahore logo"
+                class="brand-logo"
+                onerror="this.style.display='none'"
+        />
+        <span class="brand-text">ITU</span>
+    </div>
+
+    <nav id="navMenu" class="nav-links hidden" aria-label="Main navigation">
+        <button type="button" data-section="dashboardSection" class="nav-btn">Dashboard</button>
+        <button type="button" data-section="coursesSection" class="nav-btn">Courses</button>
+        <button type="button" data-section="courseDetailSection" class="nav-btn">Course Details</button>
+        <button type="button" data-section="assignmentsSection" class="nav-btn">Assignments</button>
+    </nav>
+
+    <div class="session-box">
+        <span id="currentUserLabel">Guest</span>
+        <button type="button" id="logoutBtn" class="secondary-btn hidden">Logout</button>
+    </div>
+</header>
+
+<main class="container">
+    <section id="authSection" class="panel active">
+        <h1 class="portal-title">ITU Student Portal</h1>
+        <p id="authMessage" class="status-msg"></p>
+
+        <div class="auth-single">
+            <form id="loginForm" class="card">
+                <h2>Login</h2>
+                <label>
+                    Email
+                    <input type="email" id="loginEmail" required placeholder="ali@example.com" />
+                </label>
+                <label>
+                    Password
+                    <input type="password" id="loginPassword" required placeholder="Your password" />
+                </label>
+                <button type="submit">Sign In</button>
+                <p class="auth-switch">
+                    Don't have an account?
+                    <button type="button" id="showSignupBtn" class="link-btn">Sign up</button>
+                </p>
+            </form>
+
+            <form id="signupForm" class="card hidden">
+                <h2>Sign Up</h2>
+                <label>
+                    Full Name
+                    <input type="text" id="signupName" required placeholder="Ali Khan" />
+                </label>
+                <label>
+                    Email
+                    <input type="email" id="signupEmail" required placeholder="ali@example.com" />
+                </label>
+                <label>
+                    Password
+                    <input type="password" id="signupPassword" required minlength="4" placeholder="At least 4 chars" />
+                </label>
+                <button type="submit">Create Account</button>
+                <p class="auth-switch">
+                    Already have an account?
+                    <button type="button" id="showLoginBtn" class="link-btn">Log in</button>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <section id="dashboardSection" class="panel">
+        <h2>Dashboard</h2>
+        <p class="muted">Step B will populate course and assignment stats here.</p>
+    </section>
+
+    <section id="coursesSection" class="panel">
+        <h2>Courses</h2>
+        <p class="muted">Step B will render the searchable course catalog here.</p>
+    </section>
+
+    <section id="courseDetailSection" class="panel">
+        <h2>Course Details</h2>
+        <p class="muted">Step C will display selected course modules and lessons here.</p>
+    </section>
+
+    <section id="assignmentsSection" class="panel">
+        <h2>Assignments</h2>
+        <p class="muted">Step C will add assignment creation and tracking here.</p>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
